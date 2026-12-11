@@ -3,7 +3,7 @@
 --cor-primaria:#183C63;
 --cor-segundari:#3782d2;
 --cor-fundo:#ffffff;
---cor-contraste#f9f9f9;
+--cor-contraste: #f9f9f9;
 --fonte-texto:'Segoe UI', sans-serif;
 }
 *{
@@ -21,7 +21,7 @@
 }  
 
 .tena-escuro p{
-      color.var(--cor-texto);
+      color:var(--cor-texto);
       font-weight:600;
       }
 
@@ -39,12 +39,12 @@
 .tema-escuro h2{
   color: var(--cor-primaria);
 }
- .tema-escuro .artigo-autor
+ .tema-escuro .artigo-autor{
     background-color: var(--cor-secundaria);
-}
+} 
 body {
       max-width:100vw;
-      fon-family: var(--fonte-texto);
+      font-family: var(--fonte-texto);
 }
 header {
       background-color: var(--cor-primaria);
@@ -59,7 +59,7 @@ main{
       margin: 0 auto;
       padding: 16px;
       display:flex;
-      flex-wrap; wrap;
+      flex-wrap: wrap;
 }
 article {
       display:flex;
@@ -69,7 +69,7 @@ article {
       padding: 16px;
       flex: 1 1 25%;
       flex-direction: column;
-      align-itens: center;
+      align-items: center;
       text-align: center;
       justify-content: center;
 }
@@ -88,6 +88,8 @@ img{
       padding: 12px;
       background-color: var(--cor-primaria);
 border-radius: 50%;
+}
+
 main {
         background-color: #ffffff;
         color: #0e1925;}
@@ -157,6 +159,3 @@ padding: 16px;
     padding: 16px;
 }
 }
-
-
-
