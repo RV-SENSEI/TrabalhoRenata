@@ -1,3 +1,4 @@
+
 :root {
 --cor-primaria:#183C63;
 --cor-segundari:#3782d2;
@@ -9,15 +10,31 @@
       transition: background-color 0.8s ease;
 }
 .tema-escuro{
-       --cor-primaria:#A6CEFE;
+      --cor-primaria:#A6CEFE;
       --cor-fundo:#0f172a;
       --cor-texto:#ffffff
       --cor-contraste:#1e293b;
       --cor-botao:#151428;
 }
 .tena-escuro p{
+      color: var(--cor-texto);
+}  
+
+.tena-escuro p{
       color.var(--cor-texto);
       font-weight:600;
+      }
+
+.tema-escuro a{
+      color: var(--cor-secundaria);
+}
+      .tema-escuro button {
+            border: none;
+            background-color: var(--botao);
+            color:var(--cor-texto);
+      }
+      
+            
 main {
         background-color: #ffffff;
         color: #0e1925;}
