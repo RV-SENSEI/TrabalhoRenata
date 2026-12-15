@@ -10,7 +10,6 @@
       <div>
 
          <p>Um dia, enquanto procurava um mangá na biblioteca da escola, encontrei um livro misterioso. Ao abri-lo, fui transportada para um universo onde personagens de diferentes animes existem. Agora preciso descobrir como voltar para casa!</p>
-         
 
          <button class="btn-proximo" data-proximo="2">
         Entrar no universo de Sakura Card Captors
@@ -21,17 +20,60 @@
         <div class="passo" id="passo-1">
         
         <div class="passo ativo" id="passo-0">
-        <p>Você chega à escola de Nagatoro e encontra a garota provocando Senpai enquanto ele desenha. Nagatoro percebe sua presença e começa a fazer perguntas sobre sua aparência e de onde você veio.</p>
-        <button class="btn-proximo" 
+
+         <img src="https://images.openai.com/static-rsc-4/cFTA6sBsV0u-Pd4thwzxcvWlS0Mb3w1E4kOBkcFdyoKaDROsBKCH05Ri6w1Xy2e_cXGLBlgnsa9OZQ3UMaMFUnwfYYG3CmFY7dFzK8v1vR8YLiHbx7V4oV4ojBl_g1jK6af6xxFwx08y7n7cLGlmExjw3SjXyh6qYQFqGpfXHOqVLFMgIGDHLzj2Ai8wLc5Y?purpose" alt="Nagatoro" width="130"> <h1>Nagatoro</h1>
+         
+         <img src="https://tse4.mm.bing.net/th/id/OIP.Dyxegbp3FhgYCjr-buu84gAAAA?r=0&w=450&h=658&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Senpai" width="130"> <h1>Senpai</h1> 
+         
+         <p>Você chega à escola de Nagatoro e encontra a garota provocando Senpai enquanto ele desenha. Nagatoro percebe sua presença e começa a fazer perguntas sobre sua aparência e de onde você veio.</p>
+        <img src=https://pbs.twimg.com/media/HKuIMiRW4AA5vk1.jpg alt="Nagatoro" width="130">
+         <button class="btn-proximo" 
         data-proximo="1">Conversar com Nagatoro</button>
 
         <button class="btn-proximo" 
-        data-proximo="2"> Procurar Senpai no clube de arte </button>
+        data-proximo="2"> Procurar Senpai no clube de arte</button>
 
         <div class="passo" id="passo-2">
           <p>Você chega à cidade de Tomoeda e encontra Sakura Kinomoto. Ela está procurando cartas Clow que desapareceram misteriosamente. Kero percebe que você carrega uma energia diferente.</p>
            <button class="btn-proximo" data-proximo="3"> Ajudar Sakura a procurar as cartas</button>
             <button class="btn-proximo" data-proximo="4">   Conversar com Kero</button>
+
+            <div class="passo ativo" id="passo-0"> 
+       
+        <p>Você chega à escola de Nagatoro e encontra a garota provocando Senpai enquanto ele desenha. Nagatoro percebe sua presença e começa a fazer perguntas sobre sua aparência e de onde você veio.</p>
+        <button class="btn-proximo" data-proximo="1">Conversar com Nagatoro</button>
+        <button class="btn-proximo" data-proximo="2"> Procurar Senpai no clube de arte</button>
+
+
+            <main>
+        <div class="passo ativo" id="passo-0">
+            <img src="img/cenario-passo0.png" alt="">
+            <p>Um dia desses, dentro de um livro da biblioteca da escola, eu descobri uma carta antiga sobre uma cidade perdida, escondida por riquezas e belezas naturais. Nessa carta, a autora deixa algumas pistas para encontrar essa cidade e eu decidi segui-las!</p>
+            <button class="btn-proximo" data-proximo="1">Rio de Janeiro</button>
+            <button class="btn-proximo" data-proximo="2">Pernambuco</button>
+        </div>
+        <div class="passo" id="passo-1">
+            <p>Você começa sua jornada no Rio de Janeiro, subindo o Pico da Tijuca ao amanhecer para encontrar a primeira pista.</p>
+            <button class="btn-proximo" data-proximo="3">Procurar a pista no topo do pico</button>
+            <button class="btn-proximo" data-proximo="4">Desistir e voltar para casa</button>
+        </div>
+        <div class="passo" id="passo-2">
+            <p>Em Pernambuco, você visita a histórica cidade de Olinda. Na carta, uma das pistas indica que para localizar a entrada para a cidade perdida você deve procurar a próxima pista em um dos pontos turísticos da cidade. Por qual você começa?</p>
+            <button class="btn-proximo" data-proximo="5">Investigar as igrejas antigas</button>
+            <button class="btn-proximo" data-proximo="6">Explorar as praias próximas</button>
+        </div>
+    
+      
+</div>
+
+
+
+<main>
+        <div class="passo ativo" id="passo-1">
+
+<script src="script.js"></script>
+</body>
+</html>
 </div>
 
 
