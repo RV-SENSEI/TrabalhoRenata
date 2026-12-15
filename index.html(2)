@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Em busca do universo dos animes</title>
+</head>
+<body>
+    <main>
+      <div>
+
+         <p>Um dia, enquanto procurava um mangá na biblioteca da escola, encontrei um livro misterioso. Ao abri-lo, fui transportada para um universo onde personagens de diferentes animes existem. Agora preciso descobrir como voltar para casa!</p>
+         
+
+         <button class="btn-proximo" data-proximo="2">
+        Entrar no universo de Sakura Card Captors
+     </button> 
+
+     
+     <button> Entrar no universo de Nagatoro</button>
+        <div class="passo" id="passo-1">
+        
+        <div class="passo ativo" id="passo-0">
+        <p>Você chega à escola de Nagatoro e encontra a garota provocando Senpai enquanto ele desenha. Nagatoro percebe sua presença e começa a fazer perguntas sobre sua aparência e de onde você veio.</p>
+        <button class="btn-proximo" 
+        data-proximo="1">Conversar com Nagatoro</button>
+
+        <button class="btn-proximo" 
+        data-proximo="2"> Procurar Senpai no clube de arte </button>
+
+        <div class="passo" id="passo-2">
+          <p>Você chega à cidade de Tomoeda e encontra Sakura Kinomoto. Ela está procurando cartas Clow que desapareceram misteriosamente. Kero percebe que você carrega uma energia diferente.</p>
+           <button class="btn-proximo" data-proximo="3"> Ajudar Sakura a procurar as cartas</button>
+            <button class="btn-proximo" data-proximo="4">   Conversar com Kero</button>
+</div>
+
+
+        
+</div>
+    </main>
+    
+</body>
+</html>
